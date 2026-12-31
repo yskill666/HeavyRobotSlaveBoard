@@ -29,7 +29,7 @@ err_t can_device_register_all(void)
 {
     err_t status;
 
-    /* FDCAN1: 龙门架 4×M3508 (ID 1~4, 组 0x200) */
+    /* FDCAN1: 龙门架 4×M2006 (ID 1~4, 组 0x200) */
     status = dj_motor_bus_init(&s_can1_dj_bus, BSP_CAN1);
     if (status != OK)
     {

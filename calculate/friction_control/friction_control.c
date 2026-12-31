@@ -9,7 +9,7 @@
 #include "main.h"
 
 /* 0: 只解算不发电流（首测安全锁）；1: 正常发电流 */
-#define FRICTION_ACTUATION_ENABLED  (0)
+#define FRICTION_ACTUATION_ENABLED  (1)
 
 typedef struct
 {
